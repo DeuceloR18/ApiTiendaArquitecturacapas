@@ -1,0 +1,265 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\.gitignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\tiendaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\tiendaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\migrations\\20260825065622_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\migrations\\20260825065622_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\repositories\\idproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\repositories\\idproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\tiendaapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\tiendaapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|c:\\users\\usuario\\documents\\8vo semestre\\analisis ii\\tiendaapi\\tiendaapi\\tiendaapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{10B209E8-DE38-45D0-8BB0-67382BF1FBCB}|TiendaApi\\TiendaApi.csproj|solutionrelative:tiendaapi\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\.gitignore",
+              "RelativeDocumentMoniker": "TiendaApi\\.gitignore",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\.gitignore",
+              "RelativeToolTip": "TiendaApi\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-25T14:14:51.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TiendaApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\TiendaApi.csproj",
+              "RelativeDocumentMoniker": "TiendaApi\\TiendaApi.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\TiendaApi.csproj",
+              "RelativeToolTip": "TiendaApi\\TiendaApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-25T07:29:23.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260825065622_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Migrations\\20260825065622_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Migrations\\20260825065622_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Migrations\\20260825065622_InitialCreate.cs",
+              "RelativeToolTip": "TiendaApi\\Migrations\\20260825065622_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-25T06:56:23.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Program.cs",
+              "RelativeToolTip": "TiendaApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T08:13:11.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Services\\ProductService.cs",
+              "RelativeToolTip": "TiendaApi\\Services\\ProductService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T08:05:33.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Services\\IProductService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Services\\IProductService.cs",
+              "RelativeToolTip": "TiendaApi\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T08:04:05.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "TiendaApi\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T07:49:16.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\appsettings.json",
+              "RelativeDocumentMoniker": "TiendaApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\appsettings.json",
+              "RelativeToolTip": "TiendaApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-24T07:05:57.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "TiendaApi\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T08:11:20.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IdProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Repositories\\IdProductRepository.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Repositories\\IdProductRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Repositories\\IdProductRepository.cs",
+              "RelativeToolTip": "TiendaApi\\Repositories\\IdProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T07:46:38.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TiendaApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T07:11:56.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "TiendaApi\\Models\\Products.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\Models\\Products.cs",
+              "RelativeToolTip": "TiendaApi\\Models\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-24T07:08:00.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TiendaApi.http",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\TiendaApi.http",
+              "RelativeDocumentMoniker": "TiendaApi\\TiendaApi.http",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\TiendaApi.http",
+              "RelativeToolTip": "TiendaApi\\TiendaApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-08-24T05:43:09.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\docker-compose.yml",
+              "RelativeDocumentMoniker": "TiendaApi\\docker-compose.yml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\8vo Semestre\\Analisis II\\TiendaApi\\TiendaApi\\TiendaApi\\docker-compose.yml",
+              "RelativeToolTip": "TiendaApi\\docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-08-24T06:12:18.953Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
